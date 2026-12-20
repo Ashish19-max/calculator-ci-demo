@@ -21,3 +21,4 @@ A simple Java Calculator automation project.
 
 ## Execute Tests
 mvn clean test
+Testing automatic Jenkins CI trigger through GitHub webhook.
